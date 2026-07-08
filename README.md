@@ -265,7 +265,7 @@ Predicts the selling price of a used car.
 
 ```bash
 git clone https://github.com/JasmineThant/car-price-prediction.git
-cd car-price-prediction-ml
+cd car-price-prediction
 ```
 
 ## How to Run
