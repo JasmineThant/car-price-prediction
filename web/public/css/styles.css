@@ -1,0 +1,16 @@
+body {
+  background: #f5f7fb;
+}
+.hero {
+  background: linear-gradient(135deg, #eef5ff 0%, #ffffff 100%);
+}
+.stats-card {
+  border: 1px solid #e7ecf3;
+}
+.result-card {
+  position: sticky;
+  top: 1rem;
+}
+code {
+  color: #0d6efd;
+}
